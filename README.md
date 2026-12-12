@@ -16,7 +16,7 @@ I'm currently building my technical skills in Python, Java, MySQL, and Power BI.
 
 **Tools & Technologies:** Git, GitHub, VS Code, MS Office
 
-**Core Concepts:** Object-Oriented Programming, Data Structures & Algorithms, Database Management Systems
+**Core Concepts:** Object-Oriented Programming , Database Management Systems
 
 ## Areas of Interest
 
